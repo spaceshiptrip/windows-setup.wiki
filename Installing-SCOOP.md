@@ -8,6 +8,7 @@ Unexpected side-effects from installing and uninstalling programs
 The need to find and install dependencies
 The need to perform extra setup steps to get a working program
 
+Scoop is a package manager for windows that you can install *nix software.  Similar to `brew`, `yum`, `apt`, etc.
 
 https://github.com/lukesampson/scoop
 
@@ -28,4 +29,14 @@ iwr -useb get.scoop.sh | iex
 Install aria2 to take advantage of parallel download:
 ```
 scoop install aria2
+```
+
+When installing software, just perform the command:
+
+```
+scoop install <software>
+
+# Example
+
+scoop install neofetch
 ```
