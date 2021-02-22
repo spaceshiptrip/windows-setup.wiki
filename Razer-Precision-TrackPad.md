@@ -1,3 +1,6 @@
+Other Links:
+https://insider.razer.com/index.php?threads/windows-10-precision-touchpad-drivers.7372/
+
 Look at the steps here:
 https://www.reddit.com/r/razer/comments/gfahjs/how_to_get_windows_precision_touchpad_drivers_on/
 
